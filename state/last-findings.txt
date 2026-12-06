@@ -1,4 +1,4 @@
-Chiropractic|San Tomas/Santa Clara|Dec 10|4|Daniel Axelrod, DC|11:10 AM,11:50 AM,2:30 PM,3:10 PM
+Chiropractic|San Tomas/Santa Clara|Dec 10|3|Daniel Axelrod, DC|11:50 AM,2:30 PM,3:10 PM
 Chiropractic|San Tomas/Santa Clara|Dec 14|5|Daniel Axelrod, DC|10:30 AM,11:10 AM,11:50 AM,8:30 AM,9:50 AM
 Chiropractic|San Tomas/Santa Clara|Dec 16|7|Daniel Axelrod, DC|10:30 AM,11:10 AM,11:50 AM,2:30 PM,8:30 AM,9:10 AM,9:50 AM
 Chiropractic|San Tomas/Santa Clara|Dec 17|7|Daniel Axelrod, DC|10:30 AM,1:50 PM,2:30 PM,3:10 PM,3:50 PM,8:30 AM,9:50 AM
